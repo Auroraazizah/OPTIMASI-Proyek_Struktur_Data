@@ -1,8 +1,0 @@
-Mengerjakan Laporan Praktikum, 2026-06-02 00:00:00.000, 1
-Merapikan tampilan web, 2026-06-05 00:00:00.000, 2
-Mengisi Syarat Kecapan Khusus, 2026-07-01 00:00:00.000, 2
-Menyusun Agenda Kegiatan Surival, 2026-08-30 00:00:00.000, 2
-Ngopi di rumah, 2026-09-09 00:00:00.000, 4
-Belajar untuk live coding, 2026-06-02 00:00:00.000, 1
-Mengerjakan Pekerjaan Rumah, 2026-06-10 00:00:00.000, 4
-Main Game, 2026-07-30 00:00:00.000, 4
